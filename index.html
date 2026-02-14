@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be my Valentine? 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page 1: Question -->
+    <section id="question-page" class="page active">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1 class="question">Would you be my Valentine?</h1>
+            <div class="buttons">
+                <button id="yes-btn" class="btn yes-btn">Yes ❤️</button>
+                <button id="no-btn" class="btn no-btn">No</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 2: Paris Invitation -->
+    <section id="paris-page" class="page">
+        <div class="overlay"></div>
+
+        <!-- Floating Stickers -->
+        <div class="floating-stickers">
+            <div class="sticker eiffel-tower">
+                <img src="openmoji_eiffel-tower.svg" alt="Eiffel Tower" class="svg-sticker">
+            </div>
+            <div class="sticker louvre">🖼️</div>
+            <div class="sticker arc-triomphe">🏛️</div>
+            <div class="sticker heart1">💕</div>
+            <div class="sticker heart2">💝</div>
+            <div class="sticker croissant">🥐</div>
+        </div>
+
+        <div class="content paris-content">
+            <h1 class="invitation">I invite you to Paris<br>for Valentine's next weekend! ✈️</h1>
+
+            <div class="weekend-plan">
+                <h2>Our Paris Weekend 🌹</h2>
+                <p class="feeling-text">We'll do whatever we feel like doing... ✨</p>
+
+                <div class="arrow-down" id="arrow-down">
+                    <span>↓</span>
+                </div>
+            </div>
+
+            <div class="checklist-container" id="checklist-section">
+                <h3>Things to do before leaving Paris ✓</h3>
+                <div class="checklist">
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item1">
+                        <span>💋 Kiss under the Eiffel Tower</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item2">
+                        <span>🍷 Have dinner in a cozy Parisian bistro</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item3">
+                        <span>🥐 Eat fresh croissants for breakfast</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item4">
+                        <span>📸 Take a photo in front of the Eiffel Tower</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item5">
+                        <span>⛵ Go on a romantic Seine river cruise</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item6">
+                        <span>🎨 Visit the Louvre and see the Mona Lisa</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item7">
+                        <span>🌹 Buy flowers in Montmartre</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="item8">
+                        <span>🚶‍♀️ Get lost in the streets of Paris hand in hand</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
